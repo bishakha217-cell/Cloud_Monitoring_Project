@@ -1,0 +1,9 @@
+# Hide secret mail credentials
+config.json
+
+# Hide local data telemetry streams
+*.log
+
+# Hide Python environment execution cache
+__pycache__/
+*.pyc
